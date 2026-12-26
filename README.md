@@ -54,3 +54,7 @@ Iraj Technologies LLP builds business software under the Iraj Core product famil
 - Email: hello@irajcore.com
 - Phone: +91 99263 58131
 - Address: B-107 Cosmos City, Bicholi Mardana, Indore 452016, India
+## Digital Card & Portfolio
+
+- Digital Card: https://muse.ai/s/nitin-dikey-digital-card-xfxp6xp9w5exhxyz/uoKY0Z9eToW0_z2DapduOxRTQeGuosYRUHzUehAXVac
+- Portfolio: https://muse.ai/s/iraj-technologies-portfolio-gz6xpaocxpixjo/_2eayKiBrGbWVhvTK7eXbwhUz0oJ8O4r4xbfrHa29xs
