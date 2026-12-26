@@ -1,16 +1,56 @@
-## Hi there 👋
+# Nitin Dikey
 
-<!--
-**nitindikey/nitindikey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder, **Iraj Technologies LLP** | **Iraj Core**
 
-Here are some ideas to get you started:
+Building software since **2013** — **1000+ projects** delivered.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Indore, India.
+
+## About Iraj Technologies LLP & Iraj Core
+
+Iraj Technologies LLP builds business software under the Iraj Core product family for clinics, coaching institutes and growing businesses — including Clinic, Coaching, HRMS, Payroll, CRM and ERP software.
+
+## Products
+
+- Billing
+- Accounts
+- Coaching
+- Institute
+- Audits
+- Inventory
+- HR & Payroll
+- Clinic
+- Services
+- Marketing
+- Website
+- HRMS
+- Payroll
+- CRM
+- ERP
+- WhatsApp Automation
+
+## Services
+
+- Website
+- Android & iOS App
+- CRM
+- ERP
+- LMS
+- HRMS
+- Payroll
+- Custom Software
+- WhatsApp Automation
+- Digital Marketing
+- SEO through AI
+
+## Websites
+
+- [www.irajtechnologies.com](https://www.irajtechnologies.com)
+- [www.irajcore.com](https://www.irajcore.com)
+
+## Contact
+
+- Email: info@irajtechnologies.com
+- Email: hello@irajcore.com
+- Phone: +91 99263 58131
+- Address: B-107 Cosmos City, Bicholi Mardana, Indore 452016, India
